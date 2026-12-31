@@ -1,0 +1,12 @@
+{
+  "client_id": "https://keigomatsumaru.github.io/mcp-client-metadata/worldlabs-mcp-client.json",
+  "client_name": "T3 Code World Labs MCP",
+  "client_uri": "https://keigomatsumaru.github.io/mcp-client-metadata/",
+  "redirect_uris": [
+    "http://localhost:34567/oauth/callback",
+    "http://127.0.0.1:34567/oauth/callback"
+  ],
+  "grant_types": ["authorization_code", "refresh_token"],
+  "response_types": ["code"],
+  "token_endpoint_auth_method": "none"
+}
